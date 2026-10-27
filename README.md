@@ -4,13 +4,13 @@
 
 ### <a href="https://michaelsam3an.github.io/Portfolio/"><img src="https://img.shields.io/badge/Data_Scientist_%26_ML_Engineer-14b8a6?style=for-the-badge&logoColor=white" alt="Data Scientist & ML Engineer"></a>
 
-![](https://img.shields.io/badge/Focus-Computer_Vision_%7C_Sports_Analytics-0f172a?style=flat-square&logo=python&logoColor=14b8a6)
+![](https://img.shields.io/badge/Focus-Computer_Vision_%7C_ML_%7C_Data_Analytics-0f172a?style=flat-square&logo=python&logoColor=14b8a6)
 ![](https://img.shields.io/badge/Location-Cairo%2C_Egypt-0f172a?style=flat-square&logo=googlemaps&logoColor=14b8a6)
 ![](https://img.shields.io/badge/Trainee-DEPI_Microsoft_Track-0f172a?style=flat-square&logo=microsoft&logoColor=14b8a6)
 
-I build production-ready ML systems that transform **match video and sports analytics into automated decisions**: detection ➔ tracking ➔ modeling ➔ REST APIs.
+I build production-ready ML & BI systems that transform **complex video, transactional, and sports analytics data into automated decisions**: detection ➔ tracking ➔ modeling ➔ interactive dashboards ➔ REST APIs.
 
-💼 **Open to ML / AI Engineer roles & computer-vision consulting.**
+💼 **Open to ML / AI / Data Analytics Engineer roles & consulting.**
 
 ---
 
@@ -20,6 +20,7 @@ I build production-ready ML systems that transform **match video and sports anal
 | :--- | :--- | :--- |
 | ⚽ **[PitchVision](https://github.com/MichaelSam3an/Football_CV_Project)** | Real-time football video analytics: player tracking, team assignment, possession & speed. **YOLOv8s at 84.8% mAP50**. | ![](https://img.shields.io/badge/-YOLOv8-14b8a6) ![](https://img.shields.io/badge/-ByteTrack-0f172a) ![](https://img.shields.io/badge/-OpenCV-14b8a6) ![](https://img.shields.io/badge/-PyTorch-ee4c2c) |
 | 📊 **[ScoutIQ](https://github.com/MichaelSam3an/football-scout-api)** | Scouting platform & valuation model ($R^2 = 0.753$) across 1,469 players with leakage-safe splits. | ![](https://img.shields.io/badge/-XGBoost-14b8a6) ![](https://img.shields.io/badge/-Flask-0f172a) ![](https://img.shields.io/badge/-Docker-2496ed) |
+| 💼 **[Sales Analytics](https://github.com/MichaelSam3an/sales-performance-dashboard)** | 4-page interactive Power BI dashboard tracking **$5.02M revenue** across 1k transactions with DAX & star schema. | ![](https://img.shields.io/badge/-Power_BI-F2C811?logoColor=black) ![](https://img.shields.io/badge/-DAX-0f766e) ![](https://img.shields.io/badge/-Power_Query-2563eb) |
 | 🎯 **[xG Lab](https://github.com/MichaelSam3an/XG)** | Expected-goals shot quality classification and goal probability modeling pipelines. | ![](https://img.shields.io/badge/-scikit--learn-F7931E) ![](https://img.shields.io/badge/-Pandas-150458) |
 | 🏙️ **[NYC Airbnb Analysis](https://github.com/MichaelSam3an/NYC-Airbnb-Market-Analysis)** | Spatial market analysis over 40k+ listings with custom DAX pricing metrics & Power BI dashboards. | ![](https://img.shields.io/badge/-Power_BI-F2C811?logoColor=black) ![](https://img.shields.io/badge/-Pandas-150458) |
 
@@ -45,6 +46,7 @@ I build production-ready ML systems that transform **match video and sports anal
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+      <img src="https://img.shields.io/badge/DAX-0F766E?style=flat-square"/>
     </td>
   </tr>
   <tr>
