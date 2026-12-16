@@ -18,6 +18,8 @@ I build production-ready ML & BI systems that transform **complex video, transac
 
 | Project | What It Does | Tech Stack |
 | :--- | :--- | :--- |
+
+| 🧠 **[ReKindle](https://github.com)** | Assistive AI system for Alzheimer's patients: real-time facial recognition, medication/appointment reminders, & caregiver RAG chatbot. | ![](https://shields.io) ![](https://shields.io) ![](https://shields.io) ![](https://shields.io) |
 | ⚽ **[PitchVision](https://github.com/MichaelSam3an/Football_CV_Project)** | Real-time football video analytics: player tracking, team assignment, possession & speed. **YOLOv8s at 84.8% mAP50**. | ![](https://img.shields.io/badge/-YOLOv8-14b8a6) ![](https://img.shields.io/badge/-ByteTrack-0f172a) ![](https://img.shields.io/badge/-OpenCV-14b8a6) ![](https://img.shields.io/badge/-PyTorch-ee4c2c) |
 | 📊 **[ScoutIQ](https://github.com/MichaelSam3an/football-scout-api)** | Scouting platform & valuation model ($R^2 = 0.753$) across 1,469 players with leakage-safe splits. | ![](https://img.shields.io/badge/-XGBoost-14b8a6) ![](https://img.shields.io/badge/-Flask-0f172a) ![](https://img.shields.io/badge/-Docker-2496ed) |
 | 💼 **[Sales Analytics](https://github.com/MichaelSam3an/sales-performance-dashboard)** | 4-page interactive Power BI dashboard tracking **$5.02M revenue** across 1k transactions with DAX & star schema. | ![](https://img.shields.io/badge/-Power_BI-F2C811?logoColor=black) ![](https://img.shields.io/badge/-DAX-0f766e) ![](https://img.shields.io/badge/-Power_Query-2563eb) |
